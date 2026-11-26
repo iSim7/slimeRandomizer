@@ -1,4 +1,5 @@
 AdalmanKingOfWit
+AgeraDefault
 AinzDefault
 AisDefault
 AlbedoDefault
@@ -56,6 +57,7 @@ DiabloDefault
 DiabloGothic
 DiabloHighRankCostume
 DiabloKingdom2022
+DiabloNoir
 DiabloPhantom
 Dino5Anniv
 DinoDefault

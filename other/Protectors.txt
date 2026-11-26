@@ -66,11 +66,13 @@ MilimHalloween2023
 MilimOriginalCostumeWhiteDress
 MilimSwimsuitPolkaDots
 MiseryElemental
+MiseryPirate
 MjolmireDefault
 MjurranWedding2023
 MyrdDefault
 OwnerDefault
 RainGothic
+RainPirate
 Ramiris5Anniv
 RamirisDefault
 RamirisHA2025

@@ -67,6 +67,7 @@ ElmesiaDefault
 ElmesiaHA2026
 ErenDefault
 ErenSwimsuit2026
+EspritPirate
 FernDefault
 FreyDefault
 FreySchool2025

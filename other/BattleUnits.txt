@@ -125,6 +125,7 @@ JauneGothic
 JauneHA2025
 JauneMovie2
 JauneNamedOutfit
+JauneNamedPirate
 JauneSwimsuit2025
 KagaliDefault
 KasugaDefault

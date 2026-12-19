@@ -6,6 +6,7 @@ Benimaru1kuji2024
 BenimaruMagician
 BenimaruTengu
 BerettaHA2026
+BetaDefault
 CarrionSchool2025
 CharybdisDefault
 ChloeImasml
@@ -23,6 +24,7 @@ ElementalColossusDefault
 ElfDefault
 Elmesia3Anniv
 ElmesiaDevil
+EpsilonForCard
 ErenDevil
 ErenWedding2023
 EspritDefault
